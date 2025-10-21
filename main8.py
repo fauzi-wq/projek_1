@@ -1,0 +1,7 @@
+print("universitas bina sarana informatika".lower())
+print("universitas bina sarana informatika".upper())
+print("i love programing in python ".split())
+print("i love python".startswith("i"))
+print("saya belajar python".endswith("python"))
+print('-'.join (['i','love', 'you']))
+print("belajar java di bsi.replace('java','python'))")

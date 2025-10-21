@@ -1,0 +1,11 @@
+print("=+=+=+=+ data diri mahasiswa =+=+=+=+")
+nim = input("NIM :")
+nama = input("nama lengkap : ")
+jurusan = input("jurusan : ")
+alamat = input("alamat : ")
+
+print("Hasil cetak data di atas adalah")
+print("nim : " +str(nim))
+print("nama : " +str(nama))
+print("jurusan : " +str(jurusan))
+print("alamat : " +str(alamat))
